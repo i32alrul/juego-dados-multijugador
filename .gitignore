@@ -1,0 +1,5 @@
+usuarios.txt
+*.exe
+*.o
+servidor
+cliente
